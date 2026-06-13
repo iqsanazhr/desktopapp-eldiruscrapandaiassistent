@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mac-dark: #000000;
+  --color-mac-gray: #1C1C1E;
+  --color-mac-card: #2C2C2E;
+  --color-mac-blue: #0A84FF;
+  --color-mac-green: #32D74B;
+  --color-mac-red: #FF453A;
+  --color-mac-orange: #FF9F0A;
+  --color-mac-text-secondary: #8E8E93;
+}
+
+body {
+  background-color: var(--color-mac-dark);
+  color: white;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Glassmorphism utilities */
+.glass {
+  background: rgba(28, 28, 30, 0.7);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Custom Scrollbar for macOS look */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #3A3A3C;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #48484A;
+}
